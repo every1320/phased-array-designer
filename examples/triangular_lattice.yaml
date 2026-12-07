@@ -1,0 +1,10 @@
+# Equilateral triangular lattice: about 15 % wider spacing than a rectangular lattice for the same scan angle
+f0_ghz: 27.0
+nx: 12
+ny: 12
+lattice: tri
+scan_max_deg: 60.0
+theta0_deg: 45.0
+phi0_deg: 90.0
+element: cos
+cos_q: 1.2

@@ -1,0 +1,9 @@
+# Basic example: 27 GHz, 8 x 8, cos^1.2 element, uniform amplitude, automatic spacing
+f0_ghz: 27.0
+nx: 8
+ny: 8
+scan_max_deg: 60.0
+theta0_deg: 0.0
+phi0_deg: 0.0
+element: cos
+cos_q: 1.2

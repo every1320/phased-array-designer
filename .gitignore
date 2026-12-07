@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# Program output
+padesign_out/
+out*/
+padesign_result.zip
+/config.yaml
+
+# OS
+.DS_Store
+Thumbs.db

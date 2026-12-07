@@ -1,0 +1,24 @@
+# Band 26.5–29.5 GHz, 16 x 16 patch array, Taylor 30 dB, 30° steering
+f0_ghz: 28.0
+fmin_ghz: 26.5
+fmax_ghz: 29.5
+nx: 16
+ny: 16
+scan_max_deg: 45.0
+theta0_deg: 30.0
+phi0_deg: 0.0
+taper_x: taylor
+sll_x_db: 30.0
+nbar_x: 5
+taper_y: taylor
+sll_y_db: 30.0
+nbar_y: 5
+element: patch
+patch_er: 3.0
+patch_h_mm: 0.25
+patch_eplane: x
+efficiency_pct: 80.0
+feed_loss_db: 1.5
+sigma_phase_deg: 5.0
+sigma_amp_db: 0.5
+mc_trials: 500

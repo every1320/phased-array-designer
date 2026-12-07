@@ -1,0 +1,14 @@
+# Secure defaults (for corporate / intranet PCs)
+# Applied when you run `streamlit run app.py` from the repository folder.
+# `padesign gui` enforces the same values on the command line even without this file.
+
+[browser]
+gatherUsageStats = false     # never send usage statistics to external servers
+serverAddress = "localhost"
+
+[server]
+address = "localhost"        # reachable from this PC only (blocks other PCs on the network)
+showEmailPrompt = false      # no e-mail prompt on first run
+
+[client]
+toolbarMode = "minimal"      # hide the Deploy (cloud) button
