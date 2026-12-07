@@ -191,7 +191,7 @@ Results are organized in eight tabs. Every tab refreshes when a sidebar input ch
 | Inverse design | Smallest array and taper that meet the targets | Tick any of Gain target (realized gain or directivity), x-axis and y-axis HPBW targets and Sidelobe target, then press "Run inverse design". "Apply this design to the inputs" copies Nx, Ny and the tapers to the sidebar and resets steering to 0° |
 | Manufacturing errors | Distributions of PSL, gain and pointing error under random channel errors | Set σφ or σA above 0 under "Manufacturing errors" in the sidebar, then press "Run Monte Carlo". Shows the 95th-percentile PSL, the mean gain change (theory in the tooltip), the 95th-percentile pointing error and cumulative distributions |
 | Patch calculator | Rectangular patch W, L, εeff, ΔL, slot conductances, edge input resistance, inset depth and bandwidth estimate | Enter resonant frequency, εr, thickness and matching impedance (50 Ω by default). Works independently of the array |
-| Validation | Results of the 32 validation checks | Press "Run validation"; it finishes in about 3 s (Section 13) |
+| Validation | Results of the 32 validation checks | Press "Run validation"; it finishes in about 2 s (Section 13) |
 | Export | Result files and the CLI command that reproduces the result | Download Result JSON, Pattern cuts CSV, Excitation CSV and Config YAML one by one, or press "Build ZIP with all files and figures" |
 
 - A frequency sweep keeps the phases set at f0 and changes only the frequency, so beam squint and directivity changes at the band edges appear as they would in hardware.
@@ -323,7 +323,7 @@ A yellow warning means the result was computed but the design has a problem or t
 
 ## 13. Validation and model limitations
 
-All 32 validation checks against closed-form theory and independent computations pass (about 2.4 s). Run them any time with `padesign validate` or from the GUI's Validation tab.
+All 32 validation checks against closed-form theory and independent computations pass (about 2 s). Run them any time with `padesign validate` or from the GUI's Validation tab.
 
 | Area | Checks | Reference | Tolerance |
 | --- | --- | --- | --- |

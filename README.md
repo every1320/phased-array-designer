@@ -34,7 +34,7 @@ Full documentation: **[User manual](docs/USER_MANUAL.md)** · [Changelog](CHANGE
 pip install -e .            # or: pip install -r requirements.txt
 padesign gui                # web GUI with secure settings applied, http://localhost:8501
 streamlit run app.py        # from the repository folder; applies .streamlit/config.toml
-padesign validate           # validation against theory (32 checks, about 3 s)
+padesign validate           # validation against theory (32 checks, about 2 s)
 python -m pytest            # full test suite (engine, CLI, GUI)
 ```
 
@@ -227,7 +227,7 @@ src/padesigner/
   validation.py  validation checks against theory
   export.py, plots.py, cli.py, gui.py
 tests/           pytest (validation checks, engine, CLI, GUI)
-examples/        example configs and a CST-format pattern file
+examples/        example config files
 app.py           Streamlit entry point
 .streamlit/      secure GUI settings (statistics off, localhost only)
 ```
@@ -247,4 +247,4 @@ installation. Dependencies are read from `requirements.txt`. Use only example da
 
 ## License
 
-MIT
+Released under the [MIT License](LICENSE).
