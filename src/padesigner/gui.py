@@ -729,7 +729,7 @@ def on_streamlit_cloud() -> bool:
 
 def security_banner():
     if on_streamlit_cloud():
-        st.caption("Public demo on Streamlit Community Cloud. For confidential designs, run it locally with "
+        st.caption("Public demo on Streamlit Community Cloud. To keep your inputs private, run it locally with "
                    "`padesign gui` (no telemetry, reachable from your PC only).")
         return
     issues = security_status()
