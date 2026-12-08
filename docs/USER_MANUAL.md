@@ -26,7 +26,7 @@ Mutual coupling, active reflection and surface waves are not modeled, so confirm
 Install into a virtual environment. It lives inside the project folder, so deleting the folder later removes the libraries too, and your existing Python setup stays untouched.
 
 1. **Check Python:** run `py --version` in a command prompt. Version 3.10 or later is required. If nothing appears, install Python from python.org and tick "Add python.exe to PATH" on the first screen.
-2. **Unzip:** extract `phased-array-designer.zip` and open a command prompt in that folder.
+2. **Get the code:** run `git clone https://github.com/every1320/phased-array-designer.git` (or on GitHub choose Code → Download ZIP and extract it; that folder is named `phased-array-designer-main`) and open a command prompt in that folder.
 3. **Create the environment and install:** run the commands below.
 4. **Check:** `padesign --version` should print `padesigner 1.2.0`.
 
@@ -40,12 +40,12 @@ padesign --version
 
 - On macOS or Linux, use `python3` instead of `py` and `source .venv/bin/activate` instead of `.venv\Scripts\activate`.
 - A virtual environment stores absolute paths. If you move or copy the project folder, delete `.venv` and repeat step 3 in the new location.
-- When you receive a new zip, repeat step 3 in the new folder: an editable (`-e`) install points to the folder it was installed from.
+- When you put a new version in a new folder, repeat step 3 there: an editable (`-e`) install points to the folder it was installed from.
 
-**On a corporate PC**
+**On a restricted network**
 
 - `pip install` downloads packages from PyPI. It is the only step that reaches the internet, so use an approved package mirror if your network requires one.
-- Keep results built from proprietary data (measured element patterns, measurements, design specs) inside the company.
+- Keep results built from non-public data (measured element patterns, measurements, design specs) on your own PC rather than on public sites.
 
 ## 3. Starting and stopping
 
@@ -311,9 +311,9 @@ A yellow warning means the result was computed but the design has a problem or t
 | `'pip' is not recognized as an internal or external command` | Use `py -m pip install -e .`. If `py` is missing too, install Python and tick "Add python.exe to PATH" |
 | `'padesign' is not recognized` | The virtual environment is not active. Run `.venv\Scripts\activate` first, or use `py -m padesigner gui` |
 | `Fatal error in launcher: Unable to create process` after moving the folder | The virtual environment still points to the old location. Delete `.venv` and create it again (Section 2) |
-| Connection errors or time-outs during installation | A corporate firewall or proxy is blocking PyPI. Ask IT for the internal package mirror or proxy address |
+| Connection errors or time-outs during installation | A firewall or proxy is blocking PyPI. Ask your network administrator for a package mirror or proxy address |
 | The browser does not open | Open the address shown in the command prompt (default http://localhost:8501). If the port is busy, use `padesign gui --port 8600` |
-| A new zip still reports the old version | Run `python -m pip install -e .` again in the new folder and check `padesign --version` |
+| After an update, `padesign --version` still shows the old version | Run `python -m pip install -e .` again in the new folder and check `padesign --version` |
 | Red "Please check the inputs" | Check the listed items against Section 5. For example, Az 89°, El 89° is 89.98° from broadside and is not computed |
 | CLI: "θ0/φ0 and Az0/El0 cannot be given together" | Use either `--az/--el` or `--theta0/--phi0` |
 | The beam peak is slightly off the commanded direction | Expected: the element pattern is stronger toward broadside and pulls the beam that way. With an isotropic element the error is 0 |

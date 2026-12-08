@@ -31,6 +31,8 @@ Full documentation: **[User manual](docs/USER_MANUAL.md)** · [Changelog](CHANGE
 ## Install and run
 
 ```bash
+git clone https://github.com/every1320/phased-array-designer.git
+cd phased-array-designer
 pip install -e .            # or: pip install -r requirements.txt
 padesign gui                # web GUI with secure settings applied, http://localhost:8501
 streamlit run app.py        # from the repository folder; applies .streamlit/config.toml
@@ -61,9 +63,9 @@ All computation runs locally. While the program is running, it makes no outbound
 - The CLI (`padesign run` and the others) does not use the network. A test checks that the sources import no networking modules.
 - Measured: a headless browser recorded every request for 15 s after opening the GUI. With the secure settings all 143
   requests went to localhost; with Streamlit's defaults, statistics were sent to `data.streamlit.io`.
-- The only step that reaches the internet is **installation (`pip install`)**. On a corporate network, use an approved
+- The only step that reaches the internet is **installation (`pip install`)**. On a restricted network, use an approved
   package mirror or distribution.
-- Keep results built from proprietary data (measured element patterns, measurements, design specs) off public repositories and cloud demos.
+- Keep results built from non-public data (measured element patterns, measurements, design specs) off public repositories and cloud demos.
 
 ## Beam-steering coordinates (Azimuth / Elevation)
 

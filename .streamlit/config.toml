@@ -1,4 +1,4 @@
-# Secure defaults (for corporate / intranet PCs)
+# Privacy-friendly defaults: no usage statistics, reachable from this PC only
 # Applied when you run `streamlit run app.py` from the repository folder.
 # `padesign gui` enforces the same values on the command line even without this file.
 
